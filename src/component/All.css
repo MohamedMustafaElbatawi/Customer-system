@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* علشان padding ما يأثرش على العرض */
+}
+.page {
+  background-color: #000;
+  width: 100%;
+  min-height: 100vh;
+  color: #fff;
+}
+.page header {
+  padding: 15px 0;
+  text-align: center;
+  background-color: #003244;
+  box-shadow: 0 0 22px 2px #847272;
+  font-size: 33px;
+  font-weight: bold;
+  margin-bottom: 28px;
+}
+.page .dash {
+  width: 97%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+.page .dash .forms {
+  width: 40%;
+  background-color: #003244b5;
+  border-radius: 10px;
+  padding-left: 5px;
+  height: 433px;
+}
+form {
+  display: flex;
+  flex-wrap: wrap;
+}
+.page .dash .forms .inputW {
+  width: 50%;
+  padding: 10px 3px;
+  margin: 5px 0;
+}
+.page .dash .forms .inputW label {
+  display: flex;
+  flex-wrap: nowrap;
+  margin: 0 0 4px 0;
+}
+.page .dash .forms .inputW input {
+  width: 90%;
+  padding-left: 2px;
+  border: 1px solid transparent;
+  outline: none;
+  font-size: 16px;
+  border-radius: 4px;
+}
+.page .dash .forms .inputW select {
+  width: 90%;
+  border: 1px solid transparent;
+  outline: none;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.page .dash .forms button {
+  margin: 20px auto;
+  padding: 7px 10px;
+  border-radius: 5px;
+  border: none;
+  transition: all ease 0.3s;
+  font-size: 14px;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+.page .dash .forms button:hover {
+  background-color: #000;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.page .dash .bord {
+  width: 58%;
+  background-color: #003244b5;
+  border-radius: 10px;
+  padding-left: 5px;
+  height: 433px;
+  overflow: auto;
+}
+.page .dash .bord .center {
+  text-align: center;
+  margin: 10px 0;
+}
+.page .dash .bord input {
+  width: 400px;
+  border: 1px solid #000;
+  outline: none;
+  padding: 5px;
+  border-radius: 10px;
+  font-size: 16px;
+  padding-right: 30px;
+}
+.page .dash .bord .icon {
+  position: absolute;
+  right: 2%;
+  transform: translateY(44%);
+  color: #000;
+  cursor: pointer;
+}
+.page .dash .bord h4 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+table {
+  width: 100%;
+  background-color: #000;
+  border-radius: 10px;
+  min-height: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+/* الصفوف المتبادلة */
+tbody tr:nth-child(odd) {
+  background-color: #fff;
+  color: #000;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #003244b5;
+}
+.page .dash .bord table tbody tr button {
+  background-color: #000;
+  color: #fff;
+  padding: 3px 5px;
+  border-radius: 5px;
+  font-size: 15px;
+  margin: 0 4px;
+  cursor: pointer;
+}
+
+
+.page .text h2{
+  margin:  30px auto 0;
+  padding-bottom: 30px;
+  font-size: 40px;
+  background:linear-gradient(120deg, #fff, #00b1ff) ;
+  width: fit-content;
+  padding: 7px;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.page .text p{
+  margin:  30px 0;
+  font-size: 30px;
+  background:linear-gradient(120deg, #fff, #00b1ff) ;
+  /* width: fit-content; */
+  text-align: center;
+  padding: 7px;
+  -webkit-background-clip: text;
+  color: transparent;
+  display: none;
+}
+
+
+@media (max-width:991px) {
+  .page .dash{
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .page .dash .forms{width: 100%; margin-bottom: 20px; }
+  .page .dash .bord{width: 100%;}
+}
+@media (max-width:560px) {
+  .page .dash{
+    display: none;
+  }
+  .page .text h2{ display: none; }
+  .page .text p{ display:block; }
+}
